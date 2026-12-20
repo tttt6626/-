@@ -1,0 +1,13 @@
+**/MDK-ARM/Mycar/
+**/MDK-ARM/Car2/
+*.uvguix.*
+*.uvoptx
+*.lst
+*.axf
+*.hex
+*.o
+*.obj
+*.map
+*.build_log.htm
+.DS_Store
+Thumbs.db
