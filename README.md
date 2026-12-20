@@ -4,7 +4,7 @@
 
 基于 STM32F407 的双车自主循迹、无线协同与相向测距停车系统
 
-[最新发行版 V6.01](https://github.com/tttt6626/-/releases/tag/v6.0.1) · [A 车工程](versions/v6.0.0/Mycar/) · [B 车工程](versions/v6.0.0/Car2/)
+[最新发行版 V6.01](https://github.com/tttt6626/Dual-Car-Chase-System/releases/tag/v6.0.1) · [A 车工程](versions/v6.0.0/Mycar/) · [B 车工程](versions/v6.0.0/Car2/)
 
 ## 项目背景
 
@@ -66,7 +66,7 @@ flowchart LR
 
 ## 构建与调试
 
-1. 从 [V6.01 Release](https://github.com/tttt6626/-/releases/tag/v6.0.1) 下载 **Source code (zip)**，解压后进入对应车辆目录。
+1. 从 [V6.01 Release](https://github.com/tttt6626/Dual-Car-Chase-System/releases/tag/v6.0.1) 下载 **Source code (zip)**，解压后进入对应车辆目录。
 2. 在 Keil µVision 打开 `MDK-ARM/Mycar.uvprojx` 或 `MDK-ARM/Car2.uvprojx`，安装工程使用的 STM32F4 Device Pack 和 ARM 编译器，分别构建两车固件。不要把 A、B 车固件混刷。
 3. CubeMX 的 `.ioc` 保留基础配置；部分外设由 APP 层初始化。重新生成工程前先提交代码，生成后核对 APP 文件引用和 HAL 配置。
 4. 先架空验证轮向、按键、无线启停和声光提示，再做单车循迹、里程标定与终点复测。测距先用尺和软目标验证，最后才进行双车联调，记录间距、滑行距离和实际停车位置。
